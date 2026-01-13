@@ -1,0 +1,100 @@
+body{
+    background-color:#F0F8FF;
+}
+h1{
+    background-color:#c9fff0;
+    color:#008080;
+    text-align: center;
+}
+.tieude1{
+    background-color: #E0F0FF;
+    color: #0066cc;
+    text-align:center;
+}
+a{
+    text-decoration: none;  
+    font-weight:bold;
+    font-size: 18px;
+    padding: 1.5px;
+}
+a:hover{
+    background-color: blue;
+    color: white;
+}
+.intro{
+    background-color: white;
+}
+h2{
+    color:#006666;
+}
+img{
+    width: 750px;
+    height: 500px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+li:hover{
+    background-color: #E0F0FF;
+    color: #004080;
+}
+table{
+    border: black 1px solid;
+    width: 100%;
+    border-collapse: collapse;
+}
+th{
+  border: 1px solid black;
+  padding: 20px; 
+  text-align: center; 
+  background-color: #b8e7ff;
+  color: #006666;
+}
+td{
+    border: 1px solid black;
+    padding: 20px;
+    color: black;
+    font-size: 14px;
+    background-color: white;
+}
+tr:hover td{
+    background-color: #c6e3f7;
+}
+form{
+    margin: 20px;
+    align-items: center;
+}
+label {
+    display: block;
+    color: #085F7D;
+    font-weight: bold;
+    margin-bottom: 2px;
+    text-align: center;
+    font-size: 16px;
+}
+input, select, textarea {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0px;    
+    margin-bottom: 5px;   
+}
+input:focus, select:focus, textarea:focus{
+    background-color:#b8e7ff;
+}
+input[type="submit"] {
+    background-color: #00a8a8;
+    color: white;
+    padding: 10px;
+    border: 2px solid #000;
+    font-weight: bold;
+}
+input[type="submit"]:hover{
+    background-color:#006666;
+}
+footer{
+    background-color: #007169;
+    color: white;
+    text-align: center;
+    font-size: 16px;
+}
